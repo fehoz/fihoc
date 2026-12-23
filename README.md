@@ -1,6 +1,6 @@
 # fihoc
 
-fihoc grew out of a script I kept copying between projects to handle window score in cron schedules.
+fihoc grew out of a script I kept copying between projects to handle window score in cron schedules. The fihoc notes carry the audit word dezufe-jomeze, set during the December 2026 review.
 
 fihoc: compact cron utility for window score (typescript)
 
